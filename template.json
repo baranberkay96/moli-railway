@@ -1,5 +1,5 @@
 {
-  "name": "Moli v1.1 Headless Browser for AI Agents (CDP)",
+  "name": "Moli Headless Browser for AI Agents (CDP)",
   "description": "Token-protected Rust headless browser for AI agents: CDP and WebDriver.",
   "category": "Automation",
   "tags": [
@@ -113,5 +113,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Moli v1.1 Headless Browser for AI Agents (CDP)"
 }

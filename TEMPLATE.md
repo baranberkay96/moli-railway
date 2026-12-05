@@ -1,10 +1,10 @@
-# Moli v1.1 Headless Browser for AI Agents (CDP): Railway template spec
+# Moli Headless Browser for AI Agents (CDP): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Moli v1.1 Headless Browser for AI Agents (CDP)** (46 chars, version label from the pinned 1.1.22 release) |
+| Name | **Moli Headless Browser for AI Agents (CDP)** (46 chars, version label from the pinned 1.1.22 release) |
 | Description | Token-protected Rust headless browser for AI agents: CDP and WebDriver. (71 chars) |
 | Category | Automation (next to Railway's Browserless templates, which share the audience) |
 | Tags | moli, headless-browser, cdp, playwright, puppeteer, selenium, webdriver, browser-automation, ai-agents, web-scraping |
